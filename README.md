@@ -23,31 +23,31 @@ Hardware and mechanical design for a custom differential-drive **Automated Guide
 
 ```mermaid
 flowchart LR
-    BAT[12 V / 3S Battery<br/>XT30 J5 + SMBJ15A] --> SW[Power Switch<br/>CN1 B2P-VH]
-    SW --> PWR[POWER Rail<br/>GND]
-    PWR --> DRV1[DRV8871DDA U2<br/>Motor 1]
-    PWR --> DRV2[DRV8871DDA U4<br/>Motor 2]
-    PWR --> BUCK[TPS5430 U7<br/>+5 V Buck]
-    BUCK --> LDO1[RT9013-33GB U8<br/>+3.3 V Primary]
-    BUCK --> PS1[B0505S-3WR3 PS1<br/>Isolated 5 V]
+    BAT["12 V / 3S Battery<br/>XT30 J5 + SMBJ15A"] --> SW["Power Switch<br/>CN1 B2P-VH"]
+    SW --> PWR["POWER Rail<br/>GND"]
+    PWR --> DRV1["DRV8871DDA U2<br/>Motor 1"]
+    PWR --> DRV2["DRV8871DDA U4<br/>Motor 2"]
+    PWR --> BUCK["TPS5430 U7<br/>+5 V Buck"]
+    BUCK --> LDO1["RT9013-33GB U8<br/>+3.3 V Primary"]
+    BUCK --> PS1["B0505S-3WR3 PS1<br/>Isolated 5 V"]
 
-    subgraph ISOLATED [Galvanically Isolated Logic Domain — GND1]
-        PS1 --> V5ISO[+5_ISO]
-        USB[USB-C J1] -->|SSA34 CR2| V5ISO
-        V5ISO --> LDO2[AMS1117-3.3 U6<br/>+3.3_ISO]
-        USB <--> CH340[CH340C U10<br/>USART3]
-        CH340 <--> MCU[STM32F103C8T6 U1]
-        MCU -->|PB4/PB5, PB0/PB1| ISO_SIG[2x ADUM1200ARZ<br/>U3, U5]
-        MCU <-- ADC PA7/PA2 --> VSENS[HCPL-7840-300E U9<br/>Voltage Sense]
-        LINE[5-ch Line Sensor<br/>J2] --> MCU
-        ENC[Motor 1 & 2 Encoders<br/>J3, J4] --> MCU
-        I2C[TCS34725 J6 &<br/>1.3&quot; OLED J7] <-->|I2C1 PB8/PB9| MCU
-        MCU --> UI[Buzzer LS1, LEDs,<br/>START/MODE Buttons]
+    subgraph ISOLATED["Galvanically Isolated Logic Domain - GND1"]
+        PS1 --> V5ISO["+5_ISO"]
+        USB["USB-C J1"] -->|"SSA34 CR2"| V5ISO
+        V5ISO --> LDO2["AMS1117-3.3 U6<br/>+3.3_ISO"]
+        USB <--> CH340["CH340C U10<br/>USART3"]
+        CH340 <--> MCU["STM32F103C8T6 U1"]
+        MCU -->|"PB4/PB5, PB0/PB1"| ISO_SIG["2x ADUM1200ARZ<br/>U3, U5"]
+        VSENS["HCPL-7840-300E U9<br/>Voltage Sense"] -->|"ADC PA7/PA2"| MCU
+        LINE["5-ch Line Sensor<br/>J2"] --> MCU
+        ENC["Motor 1 & 2 Encoders<br/>J3, J4"] --> MCU
+        I2C["TCS34725 J6 &<br/>1.3-inch OLED J7"] <-->|"I2C1 PB8/PB9"| MCU
+        MCU --> UI["Buzzer LS1, LEDs,<br/>START/MODE Buttons"]
     end
 
     ISO_SIG --> DRV1
     ISO_SIG --> DRV2
-    PWR -->|68k / 560R| VSENS
+    PWR -->|"68k / 560R"| VSENS
 ```
 
 ## PCB layout
