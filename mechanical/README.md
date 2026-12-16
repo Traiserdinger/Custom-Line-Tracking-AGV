@@ -2,6 +2,10 @@
 
 Mechanical CAD models, engineering drawings, CNC machining STEP files, 3D-printable STL meshes, and kinematics/stability calculation diagrams for the differential-drive line-tracking AGV.
 
+<p align="center">
+  <img src="../docs/images/agv_prototype.jpg" alt="Assembled AGV Prototype" width="520">
+</p>
+
 > **Attribution:** All mechanical CAD, drawings, and calculation files in this folder are sourced from [`hubertto05/Custom-Line-Tracking-AGV`](https://github.com/hubertto05/Custom-Line-Tracking-AGV).
 
 ## Folder structure

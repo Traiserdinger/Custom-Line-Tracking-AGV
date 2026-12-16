@@ -2,7 +2,9 @@
 
 Custom 2-layer (~75 × 75 mm) main controller board for the differential-drive line-tracking AGV, designed in **Altium Designer** with 3 schematic sheets and full galvanic isolation between the motor power domain (`GND`) and logic domain (`GND1`).
 
-![Main Controller PCB Layout](../docs/images/pcb_layout.png)
+| 3D View | Top Layer | Bottom Layer |
+|---|---|---|
+| ![Main Controller PCB 3D](../docs/images/pcb_3d_top.jpg) | ![PCB Top Layer](../docs/images/pcb_top.png) | ![PCB Bottom Layer](../docs/images/pcb_bot.png) |
 
 ## Hardware blocks
 

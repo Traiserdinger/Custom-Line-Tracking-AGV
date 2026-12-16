@@ -2,9 +2,9 @@
 
 Hardware and mechanical design for a custom differential-drive **Automated Guided Vehicle (AGV)** built around an **STM32F103C8T6** main controller with full galvanic isolation between the motor power domain and the MCU logic domain.
 
-<p align="center">
-  <img src="docs/images/pcb_layout.png" alt="Main Controller PCB Layout" width="460">
-</p>
+| Assembled AGV Prototype | Main Controller PCB (3D) |
+|---|---|
+| ![AGV Prototype](docs/images/agv_prototype.jpg) | ![Main Controller PCB 3D](docs/images/pcb_3d_top.jpg) |
 
 | | |
 |---|---|
@@ -49,6 +49,14 @@ flowchart LR
     ISO_SIG --> DRV2
     PWR -->|68k / 560R| VSENS
 ```
+
+## PCB layout
+
+2-layer board (~75 × 75 mm) with a clear physical isolation split between the motor power domain (`GND`) and the MCU logic domain (`GND1`).
+
+| Top Layer | Bottom Layer |
+|---|---|
+| ![PCB Top Layer](docs/images/pcb_top.png) | ![PCB Bottom Layer](docs/images/pcb_bot.png) |
 
 ## Schematic
 
@@ -103,7 +111,7 @@ The complete schematic, PCB layout print, and BOM are in [`docs/KietPCB_Schemati
 │   └── README.md                               Mechanical files index & attribution
 ├── docs/
 │   ├── KietPCB_Schematic_and_Layout.pdf        Full schematic, PCB layout & BOM PDF
-│   └── images/                                 Rendered schematic sheets & PCB preview PNGs
+│   └── images/                                 Prototype photo, PCB 3D/top/bottom views & schematic previews
 ├── .gitignore
 └── README.md
 ```
