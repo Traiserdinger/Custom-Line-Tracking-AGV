@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\Public\Documents\Altium\Projects\Ki?t Project PCB\KietPCB.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=kietpcb-roundholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=kietpcb-slotholes.txt|DrillLayers=gtl,gbl

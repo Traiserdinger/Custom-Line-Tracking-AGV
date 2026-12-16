@@ -1,0 +1,29 @@
+# ---------- Altium Designer ----------
+__Previews/
+History/
+Project Logs for */
+*.SchDocPreview
+*.PcbDocPreview
+*.~*
+*.$$$*
+.~lock.*
+~$*
+*.bak
+*.tmp
+Error.pdf
+
+# ---------- SolidWorks / CAD ----------
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+*.dwl
+*.dwl2
+
+# ---------- Archives ----------
+*.rar
+
+# ---------- OS / editors ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp

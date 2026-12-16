@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [Ki?t Project PCB.PrjPcb]
+   Generated File[KietPCB-RoundHoles.TXT]
+   Generated File[KietPCB-SlotHoles.TXT]
+   Generated File[KietPCB.LDP]
+   Generated File[KietPCB.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 3:11:47 CH On 17/11/2026

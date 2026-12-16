@@ -1,0 +1,12 @@
+DRC Rules Export File for PCB: C:\Users\Public\Documents\Altium\Projects\Ki?t Project PCB\KietPCB.PcbDoc
+RuleKind=SolderMaskExpansion|RuleName=TentedVia|Scope=Board|Minimum=1.97
+RuleKind=Clearance|RuleName=Clearance_component|Scope=Board|Minimum=7.87
+RuleKind=Width|RuleName=AllSig|Scope=Board|Minimum=5.98
+RuleKind=Width|RuleName=PWR_LO|Scope=Board|Minimum=11.81
+RuleKind=Width|RuleName=PWR_MID|Scope=Board|Minimum=15.75
+RuleKind=Width|RuleName=MOTOR_OUT|Scope=Board|Minimum=19.69
+RuleKind=Clearance|RuleName=Clearance_iso|Scope=Board|Minimum=39.37
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=1.97
+RuleKind=Width|RuleName=PWR_HI|Scope=Board|Minimum=19.69
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=5.91
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
